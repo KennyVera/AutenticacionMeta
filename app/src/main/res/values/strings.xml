@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AutenticacionMeta</string>
+
+    <!-- Reemplazar por el App ID y Client Token reales de Meta Developers -->
+    <string name="facebook_app_id" translatable="false">1693115121920832</string>
+    <string name="fb_login_protocol_scheme" translatable="false">fb1693115121920832</string>
+    <string name="facebook_client_token" translatable="false">83584bf16415d7a0fe3900c98a935b27</string>
+
+    <string name="login_title">Autenticación con Facebook</string>
+    <string name="login_description">Inicia sesión con tu cuenta de Facebook. Firebase verificará tu identidad de forma segura.</string>
+    <string name="continue_with_facebook">Continuar con Facebook</string>
+    <string name="login_cancelled">Inicio de sesión cancelado.</string>
+    <string name="login_error">No se pudo iniciar sesión. Inténtalo de nuevo.</string>
+    <string name="no_internet">Sin conexión a Internet. Revisa tu red e inténtalo de nuevo.</string>
+    <string name="firebase_auth_error">No se pudo autenticar con Firebase.</string>
+    <string name="login_in_progress">Procesando autenticación…</string>
+    <string name="profile_title">Perfil</string>
+    <string name="label_name">Nombre</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_uid">UID de Firebase</string>
+    <string name="label_provider">Proveedor</string>
+    <string name="value_unavailable">No disponible</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="user_photo_content_description">Fotografía del usuario</string>
+    <string name="provider_facebook">Facebook</string>
+</resources>

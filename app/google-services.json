@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234714445710",
+    "project_id": "facebookauthapp-d74db",
+    "storage_bucket": "facebookauthapp-d74db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234714445710:android:11a5bb05e5796376d4d6df",
+        "android_client_info": {
+          "package_name": "com.example.autenticacionmeta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_Y5Iqv_Ct8x5YgU5Yost_RB6ab5w4x2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
